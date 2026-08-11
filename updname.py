@@ -1,3 +1,7 @@
+#this was created for linux. I think this might have a logic error on windows
+#as windows is case insensitive
+#i cant be bothered to make it work for windows im sorry
+#i really don't want to boot my windows PC, i prefer it gathers dust
 import os
 import re
 #set to True for safety, set False actually to rename
